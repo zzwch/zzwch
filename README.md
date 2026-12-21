@@ -1,13 +1,13 @@
 ### Hi there 👋
-- 🔭 I’m currently working on analyses of scRNA-seq data.
-- 🌱 I’m currently learning Python.
-- 👯 I’m looking to collaborate on inducing HSC regeneration in vitro.
-- 🤔 I’m looking for help with mathematics and experiments in vitro.
-- 💬 Ask me about bioinformatics.
-- 📫 How to reach me: zzwchsxx@gmail.com
-- 😄 Pronouns: Hazard
+- 🔭 I’m currently working on clonal lineage tracing, using cellular barcoding to directly label hematopoietic stem cells (HSCs) in vivo and study their development and differentiation.
+- 🌱 I’m currently learning AI for Science.
+- 👯 I’m looking to collaborate on clonal tracing and HSC biology, especially in vivo barcoding and lineage reconstruction.
+- 🤔 I’m looking for help with mathematics, statistical modeling, and experimental design for lineage tracing.
+- 💬 Ask me about bioinformatics and data visualization.
+- 📫 How to reach me: lizc07@126.com
 - ⚡ Fun fact: I love data visualization.
 
+**Research interests:** Clonal lineage tracing; cellular barcoding; in vivo HSC labeling; HSC development, differentiation, homeostasis, and disease — understood from a clonal perspective.
 <!--
 **zzwch/zzwch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
